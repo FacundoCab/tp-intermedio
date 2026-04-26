@@ -1,0 +1,50 @@
+@import url(pag-princ.css);
+
+h1{
+    text-align: center;
+        margin-top: 30px;
+        margin-bottom: 20px;
+}
+
+.spancontac{
+        background-color: black;
+        padding: 10px;
+        font-size: 2rem;
+}
+
+.wsp{
+    text-align: center;
+    font-size: 23px;
+}
+
+.formulariodiv{
+    margin-top: 35px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+form{
+    background-color: rgb(0, 0, 0);
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 10px;
+
+}
+
+.divclass{
+    font-size: 20px;
+}
+
+input {
+    color: black;
+}
+
+.confir{
+display: flex;
+}
+
+.boton{
+    background-color: #8d0909;
+    color: rgb(0, 0, 0);
+}
