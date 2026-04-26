@@ -67,6 +67,10 @@ header nav a img {
             margin-bottom: 65px;
             font-size: 2.5rem;
     }
+    .strongclass{
+        background-color: black;
+        padding: 10px;
+    }
 
     .aplicacion {
             display: flex;
